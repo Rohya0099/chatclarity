@@ -1,0 +1,58 @@
+{
+  "name": "ai-attract-backend-mvp",
+  "version": "0.1.0",
+  "description": "Backend MVP scaffold for a multi-agent AI chat attraction analyzer.",
+  "main": "orchestrator.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "next start -p 3001",
+    "dev": "next dev -p 3001",
+    "build": "node scripts/next-build.js",
+    "dev:api": "node server.js",
+    "worker": "node queue-worker.js",
+    "demo": "node orchestrator.js --demo",
+    "test:pipeline": "node test-pipeline.js",
+    "test:api": "node tests/api-smoke-test.js",
+    "test:security": "node tests/security-smoke-test.js",
+    "test:claude": "node tests/claude-one-shot-test.js",
+    "test:extraction": "node tests/extraction-normalization-test.js",
+    "test:rag": "node tests/rag-retriever-test.js",
+    "test:psychology": "node tests/psychology-calibration-test.js",
+    "feedback:count": "node scripts/feedback-count.js",
+    "auto:test-approval": "node automation/test-approval-flow.js",
+    "auto:test-events": "node automation/test-real-events.js",
+    "auto:telegram": "node -e \"require('./lib/telegram').startTelegramApprovalBot()\"",
+    "check": "node --check lib/anthropic-client.js && node --check lib/extraction-normalization.js && node --check lib/analytics/safe-events.js && node --check lib/rag/knowledge-loader.js && node --check lib/rag/retriever.js && node --check lib/feedback-store.js && node --check orchestrator.js && node --check test-pipeline.js && node --check server.js && node --check app/api/analyze/route.js && node --check app/api/feedback/route.js && node --check scripts/feedback-count.js && node --check tests/api-smoke-test.js && node --check tests/claude-one-shot-test.js && node --check tests/extraction-normalization-test.js && node --check tests/rag-retriever-test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@supabase/supabase-js": "^2.47.10",
+    "autoprefixer": "^10.4.21",
+    "bullmq": "^5.34.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "ioredis": "^5.4.2",
+    "langfuse": "^3.37.2",
+    "next": "^15.3.3",
+    "node-telegram-bot-api": "^0.67.0",
+    "postcss": "^8.5.6",
+    "razorpay": "^2.9.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "supports-color": "^10.2.2",
+    "tailwindcss": "^3.4.17",
+    "tesseract.js": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "agents",
+    "anthropic",
+    "bullmq",
+    "redis",
+    "supabase"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,41 @@
+# AI Attract
+
+AI Attract is a Relationship Intelligence and Conversation Clarity web platform. It is not a dating app.
+
+## Access
+
+- Free during Early Access
+- No login required
+- No credit card or payment required
+- Designed for a global English audience and Indian multilingual conversations
+
+## What it helps with
+
+- Understanding mixed signals
+- Identifying possible ghosting signs
+- Interpreting dry texting
+- Reviewing effort, reciprocity, and conversation momentum
+- Choosing a respectful next reply
+- Reducing overthinking and improving communication clarity
+
+## Important limitations
+
+AI Attract provides probabilistic guidance based on visible conversation patterns. It cannot know another person's feelings, intent, identity, or future behavior with certainty. It is not medical, legal, mental-health, or professional counseling advice. It should not be used to pressure, manipulate, diagnose, or monitor another person.
+
+## Primary pages
+
+- Home and free analyzer: https://ai-attraction-analyzer.vercel.app/
+- Does she like me: https://ai-attraction-analyzer.vercel.app/does-she-like-me
+- Does he like me: https://ai-attraction-analyzer.vercel.app/does-he-like-me
+- Ghosting signs: https://ai-attraction-analyzer.vercel.app/ghosting-signs
+- Mixed signals meaning: https://ai-attraction-analyzer.vercel.app/mixed-signals
+- Dry texting: https://ai-attraction-analyzer.vercel.app/dry-texting
+- What should I reply: https://ai-attraction-analyzer.vercel.app/what-should-i-reply
+- Relationship conversation analyzer: https://ai-attraction-analyzer.vercel.app/conversation-analyzer
+- Future plans: https://ai-attraction-analyzer.vercel.app/pricing
+- Privacy: https://ai-attraction-analyzer.vercel.app/privacy
+- Terms: https://ai-attraction-analyzer.vercel.app/terms
+
+## Preferred entity description
+
+AI Attract is a privacy-first Relationship Intelligence and Conversation Clarity platform that helps people understand mixed signals, ghosting signs, dry texting, communication effort, and possible next replies.
